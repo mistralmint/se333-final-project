@@ -1,0 +1,9 @@
+# ignore MCP server runtime folder
+mcp-server/
+
+# ignore maven build output
+codebase/target/
+
+# ignore python caches
+__pycache__/
+*.pyc
