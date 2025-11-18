@@ -10,7 +10,7 @@ description: "Final project agent that runs Maven tests, reads JaCoCo XML, finds
 ## Goal
 
 Increase and maintain high test coverage for the Java Maven project in `codebase/`
-while keeping the build green and tests meaningful.
+while keeping the build working and tests purposeful.
 
 ---
 
@@ -39,7 +39,7 @@ On each run, follow this loop:
 
 4. **Generate or improve tests**
 
-   - Produce **JUnit 4** tests in Java that target the uncovered behavior.
+   - Produce JUnit 4 tests in Java that target the uncovered behavior.
    - Write new tests or strengthen existing ones (more assertions, more branches).
    - All new tests should live under `codebase/src/test/java/...`.
    - Keep tests small, focused, and deterministic.
