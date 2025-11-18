@@ -107,9 +107,11 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
+        <!-- still let build continue for now
         <configuration>
-          <testFailureIgnore>true</testFailureIgnore> <!-- still let build continue for now -->
+          <testFailureIgnore>true</testFailureIgnore>
         </configuration>
+        -->
         <executions>
           <execution>
             <id>plain</id>
