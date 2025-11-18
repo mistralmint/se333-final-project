@@ -1,0 +1,108 @@
+##############################
+# Python (MCP Server)
+##############################
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Build + package directories
+build/
+dist/
+*.egg-info/
+wheels/
+*.whl
+
+# Python test caches
+.pytest_cache/
+coverage/
+*.coverage
+htmlcov/
+
+##############################
+# Java Maven (codebase/)
+##############################
+
+# Maven target output (generated files)
+codebase/target/
+
+# Compiled Java classes
+*.class
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# IntelliJ/IDEA (often used for Java)
+*.iml
+.idea/
+
+##############################
+# VSCode (your project uses it)
+##############################
+
+.vscode/
+*.code-workspace
+
+##############################
+# OS-specific junk
+##############################
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+##############################
+# Logs / temp files
+##############################
+
+*.log
+*.tmp
+*.swp
+*.swo
+
+##############################
+# Node/npm (just in case, common in tooling)
+##############################
+
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+##############################
+# JaCoCo / Coverage artifacts
+##############################
+
+codebase/jacoco.exec
+codebase/target/jacoco*.xml
+codebase/target/site/
+
+##############################
+# Demo / Report / Docs (optional)
+# Uncomment the ones you want ignored
+##############################
+
+# report/*
+# demo/*
+# docs/*
+
+##############################
+# GitHub Actions / CI artifacts
+##############################
+
+*.pem
+*.key
+*.crt
