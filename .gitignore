@@ -1,9 +1,15 @@
-# ignore MCP server runtime folder
-mcp-server/
-
-# ignore maven build output
+##############################
+# Maven / Java
+##############################
 codebase/target/
 
-# ignore python caches
+##############################
+# MCP server (Python)
+##############################
+
+# Virtual env inside mcp-server
+mcp-server/.venv/
+
+# Python caches in any folder
 __pycache__/
 *.pyc
